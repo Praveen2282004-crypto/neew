@@ -1,0 +1,15 @@
+{
+    "name": "example/outdated-demo",
+    "require": {
+        "monolog/monolog": "1.0.*",         // latest is 3.x
+        "guzzlehttp/guzzle": "^6.5",        // latest is 7.x
+        "symfony/console": "^4.4",          // latest is 6.x
+        "doctrine/orm": "^2.6",             // latest is 2.17+
+        "phpunit/phpunit": "^8.0"           // latest is 10.x
+    },
+    "config": {
+        "platform": {
+            "php": "7.2.5"
+        }
+    }
+}
